@@ -26,7 +26,7 @@
 
 <br/>
 
-<img align="right" src="https://github-readme-stats-tau-ten-45.vercel.app/api/top-langs/?username=Ritika-Agrawal811&layout=compact&t=1"/>
+<img align="right" src="https://github-readme-stats-tau-ten-45.vercel.app/api/top-langs/?username=Ritika-Agrawal811&layout=compact&t=2"/>
 
 - 📕 I love reading novels.
 - 🍫 Food is my comfort especially desserts 
@@ -47,7 +47,7 @@
 <h3> :star: My GitHub Stats </h3> 
 <br/>
 
-<img src="https://github-readme-stats-tau-ten-45.vercel.app/api?username=Ritika-Agrawal811&show_icons=true&card_width=300&t=1"/> 
+<img src="https://github-readme-stats-tau-ten-45.vercel.app/api?username=Ritika-Agrawal811&show_icons=true&card_width=300&t=2"/> 
 
 
 <br/>
