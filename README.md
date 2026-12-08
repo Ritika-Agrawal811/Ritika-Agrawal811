@@ -26,7 +26,6 @@
 
 <br/>
 
-<img align="right" src="https://github-readme-stats-tau-ten-45.vercel.app/api/top-langs/?username=Ritika-Agrawal811&layout=compact&t=3"/>
 
 - 📕 I love reading novels.
 - 🍫 Food is my comfort especially desserts 
